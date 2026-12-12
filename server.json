@@ -3,8 +3,12 @@
   "name": "com.useforo/commerce",
   "title": "Foro Agentic Commerce Gateway",
   "description": "Cross-store product search and 0%-commission direct checkout across independent brands and apps.",
-  "version": "1.9.0",
+  "version": "1.9.1",
   "websiteUrl": "https://docs.useforo.com",
+  "repository": {
+    "url": "https://github.com/cychen000/foro-mcp",
+    "source": "github"
+  },
   "icons": [
     {
       "src": "https://useforo.com/brand-kit/05-favicons-and-app-icons/icon-512x512.png",
