@@ -1,0 +1,8 @@
+# Smithery.ai remote Streamable HTTP MCP configuration for Foro
+# Live endpoint: https://api.useforo.com/mcp (keyless public read & 0%-commission checkout discovery)
+startCommand:
+  type: "http"
+configSchema:
+  type: "object"
+  properties: {}
+exampleConfig: {}

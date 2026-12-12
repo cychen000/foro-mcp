@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.useforo/commerce",
+  "title": "Foro Agentic Commerce Gateway",
+  "description": "Cross-store product search and 0%-commission direct checkout across independent brands and apps.",
+  "version": "1.9.0",
+  "websiteUrl": "https://docs.useforo.com",
+  "icons": [
+    {
+      "src": "https://useforo.com/brand-kit/05-favicons-and-app-icons/icon-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://useforo.com/brand-kit/05-favicons-and-app-icons/icon-192x192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.useforo.com/mcp"
+    }
+  ]
+}
